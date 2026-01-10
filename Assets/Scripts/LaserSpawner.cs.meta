@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1c1f080e1ab32de4eb091ad3a24166ee
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - laserPrefab: {fileID: 4093595925854662308, guid: 661441f2348300741b5adc33ab09e82f,
+      type: 3}
+  - cam: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

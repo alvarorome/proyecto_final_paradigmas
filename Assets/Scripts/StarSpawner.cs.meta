@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 76961ee256d70574d98d9935cf7cc337
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - starPrefab: {fileID: 4316399678892272336, guid: 3cef28d123a2fee4ebc0740282bf67c7,
+      type: 3}
+  - cam: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

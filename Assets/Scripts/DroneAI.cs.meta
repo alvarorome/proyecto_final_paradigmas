@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 159afa82886a18f42ba26b36dcc1f618
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - player: {instanceID: 0}
+  - missilePrefab: {fileID: 7873252649375602144, guid: 5a1bd81b76cc7314c83e1352f110db96,
+      type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
